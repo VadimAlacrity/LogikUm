@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LogikUm.tableShultse"
+             Title="Таблица Шульте"
+             BackgroundImageSource="ForNum.jpg">
+
+    <StackLayout>
+        <StackLayout Padding="0, 0">
+            <Button x:Name="HelpBut"
+                Text="?" HorizontalOptions="End" 
+                WidthRequest="50" HeightRequest="50"
+                FontSize="28" TextColor="Black" Padding="0, 0, 0, 0"
+                Margin="0,15,15,0" BackgroundColor="#97c0ca" 
+                CornerRadius="50" Clicked="HelpButClick"/>
+            <Label Text="Нажимай на цифры" 
+                   HorizontalOptions="Center" FontSize="22" 
+                   TextColor="Black" Padding="0, 10, 0, 0"/>
+            <Label Text="по возрастанию" 
+                   HorizontalOptions="Center" FontSize="22" 
+                   TextColor="Black" Padding="0, -10, 0, 10"/>
+        </StackLayout>
+        <StackLayout Orientation="Vertical">
+            <StackLayout Orientation="Horizontal" HorizontalOptions="Center" >
+                <Frame BackgroundColor="#6aa9bd" Margin="30, 20, 5, 5" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut1"  
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill" 
+                             Clicked="button1Click" />
+                </Frame>
+                <Frame BackgroundColor="#6aa9bd" Margin="5, 20, 5, 5" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut2" 
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill" 
+                             Clicked="button2Click" />
+                </Frame>
+                <Frame BackgroundColor="#6aa9bd" Margin="5, 20, 30, 5" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut3" 
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill" 
+                             Clicked="button3Click" />
+                </Frame>
+            </StackLayout>
+        </StackLayout>
+        <StackLayout Orientation="Vertical">
+            <StackLayout Orientation="Horizontal" HorizontalOptions="Center" >
+                <Frame BackgroundColor="#6aa9bd" Margin="30, 5, 5, 5" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut4"  
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill" 
+                             Clicked="button4Click" />
+                </Frame>
+                <Frame BackgroundColor="#6aa9bd" Margin="5, 5, 5, 5" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut5" 
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill" 
+                             Clicked="button5Click" />
+                </Frame>
+                <Frame BackgroundColor="#6aa9bd" Margin="5, 5, 30, 5" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut6" 
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill" 
+                             Clicked="button6Click" />
+                </Frame>
+            </StackLayout>
+            <StackLayout Orientation="Horizontal" HorizontalOptions="Center" >
+                <Frame BackgroundColor="#6aa9bd" Margin="30, 5, 5, 10" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut7" 
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill"
+                             Clicked="button7Click" />
+                </Frame>
+                <Frame BackgroundColor="#6aa9bd" Margin="5, 5, 5, 10" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut8" 
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill"
+                             Clicked="button8Click" />
+                </Frame>
+                <Frame BackgroundColor="#6aa9bd" Margin="5, 5, 30, 10" 
+                       WidthRequest="135" HeightRequest="135"
+                       CornerRadius="10" Padding="0,0,0,0">
+                    <ImageButton x:Name="numbut9" 
+                             WidthRequest="135" HeightRequest="135" 
+                             Aspect="Fill"
+                             Clicked="button9Click" />
+                </Frame>
+            </StackLayout>
+        </StackLayout>
+    </StackLayout>
+
+</ContentPage>

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LogikUm.Views.ItemDetailPage"
+             Title="Сколько палочек?"
+             BackgroundImageSource="ForNum.jpg" >
+
+    <StackLayout>
+        <StackLayout Padding="0, 0">
+            <Button x:Name="HelpBut"
+                Text="?" HorizontalOptions="End" 
+                WidthRequest="50" HeightRequest="50"
+                FontSize="28" TextColor="Black" Padding="0, 0, 0, 0"
+                Margin="0,15,15,0" BackgroundColor="#97c0ca" 
+                CornerRadius="50" Clicked="HelpButClick"/>
+            <Label Text="Посчитай палочки на картинках" HorizontalOptions="Center" 
+                   FontSize="22" TextColor="Black" Padding="0, 0, 0, 0"
+                   FontAttributes="Bold" />
+        </StackLayout>
+        <StackLayout Orientation="Horizontal" HorizontalOptions="Center" Margin="0,0,0,0" >
+            <Frame BackgroundColor="#6aa9bd" Margin="20, 20, 10, 20" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="10" Padding="0,0,0,0">
+                <ImageButton x:Name="stickbut1" 
+                                     WidthRequest="135" HeightRequest="135" 
+                                     Aspect="Fill" />
+            </Frame>
+            <Frame BackgroundColor="#6aa9bd" Margin="10, 20, 20, 20" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                <ImageButton x:Name="stickbut2" 
+                                     WidthRequest="135" HeightRequest="135" 
+                                     Aspect="Fill" />
+            </Frame>
+        </StackLayout>
+        <BoxView Color="Gray"  HeightRequest="2" 
+                 HorizontalOptions="Fill" Margin="0,0,0,0" />
+        <Frame BackgroundColor="#e1e1e1" Margin="20, 20, 20, 20" 
+               CornerRadius="10" BorderColor="Gray" Padding="5,2,5,2">
+            <StackLayout Orientation="Vertical">
+                <StackLayout Orientation="Horizontal" HorizontalOptions="Center" >
+                    <Frame BackgroundColor="#6aa9bd" Margin="15, 15, 5, 5" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="numbut1"  
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button1Click" />
+                    </Frame>
+                    <Frame BackgroundColor="#6aa9bd" Margin="5, 15, 15, 5" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="numbut2"  
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button2Click" />
+                    </Frame>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal" HorizontalOptions="Center" >
+                    <Frame BackgroundColor="#6aa9bd" Margin="15, 5, 5, 15" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="numbut3" 
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill"
+                                 Clicked="button3Click" />
+                    </Frame>
+                    <Frame BackgroundColor="#6aa9bd" Margin="5, 5, 15, 15" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                            <ImageButton x:Name="numbut4" 
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill"
+                                 Clicked="button4Click" />
+                    </Frame>
+                </StackLayout>
+            </StackLayout>
+        </Frame>
+    </StackLayout>
+    
+</ContentPage>

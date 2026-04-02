@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LogikUm.HelpPage"
+             Title="Справка"
+             BackgroundImageSource="ForHelp.jpg">
+
+    <StackLayout Orientation="Vertical" Margin="0">
+        <Label x:Name="helpText" Text=""
+               FontSize="22" TextColor="Black" HorizontalOptions="Start"
+               Padding="15,30,15,0"/>
+        <ImageButton x:Name="helpImage" Aspect="AspectFit" 
+                     WidthRequest="280" HeightRequest="500"
+                     HorizontalOptions="Center"/>
+    </StackLayout>
+    
+</ContentPage>

@@ -1,0 +1,349 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <ProduceReferenceAssembly>true</ProduceReferenceAssembly>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="OneExtra\10\**" />
+    <Compile Remove="OneExtra\1\**" />
+    <Compile Remove="OneExtra\2\**" />
+    <Compile Remove="OneExtra\3\**" />
+    <Compile Remove="OneExtra\4\**" />
+    <Compile Remove="OneExtra\5\**" />
+    <Compile Remove="OneExtra\6\**" />
+    <Compile Remove="OneExtra\7\**" />
+    <Compile Remove="OneExtra\8\**" />
+    <Compile Remove="OneExtra\9\**" />
+    <EmbeddedResource Remove="OneExtra\10\**" />
+    <EmbeddedResource Remove="OneExtra\1\**" />
+    <EmbeddedResource Remove="OneExtra\2\**" />
+    <EmbeddedResource Remove="OneExtra\3\**" />
+    <EmbeddedResource Remove="OneExtra\4\**" />
+    <EmbeddedResource Remove="OneExtra\5\**" />
+    <EmbeddedResource Remove="OneExtra\6\**" />
+    <EmbeddedResource Remove="OneExtra\7\**" />
+    <EmbeddedResource Remove="OneExtra\8\**" />
+    <EmbeddedResource Remove="OneExtra\9\**" />
+    <None Remove="OneExtra\10\**" />
+    <None Remove="OneExtra\1\**" />
+    <None Remove="OneExtra\2\**" />
+    <None Remove="OneExtra\3\**" />
+    <None Remove="OneExtra\4\**" />
+    <None Remove="OneExtra\5\**" />
+    <None Remove="OneExtra\6\**" />
+    <None Remove="OneExtra\7\**" />
+    <None Remove="OneExtra\8\**" />
+    <None Remove="OneExtra\9\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="BackImage\ForAnimal.jpg" />
+    <None Remove="FindAnimal\Волк.jpg" />
+    <None Remove="FindAnimal\Жираф.jpg" />
+    <None Remove="FindAnimal\Зебра.jpg" />
+    <None Remove="FindAnimal\Корова.jpg" />
+    <None Remove="FindAnimal\Кошка.jpg" />
+    <None Remove="FindAnimal\Лев.jpg" />
+    <None Remove="FindAnimal\Лиса.jpg" />
+    <None Remove="FindAnimal\Лошадь.jpg" />
+    <None Remove="FindAnimal\Лягушка.jpg" />
+    <None Remove="FindAnimal\Медведь.jpg" />
+    <None Remove="FindAnimal\Мышь.jpg" />
+    <None Remove="FindAnimal\Обезьяна.jpg" />
+    <None Remove="FindAnimal\Овца.jpg" />
+    <None Remove="FindAnimal\Свинья.jpg" />
+    <None Remove="FindAnimal\Собака.jpg" />
+    <None Remove="FindPatch\Palace\palcae1.jpg" />
+    <None Remove="FindPatch\Palace\palcae10.jpg" />
+    <None Remove="FindPatch\Palace\palcae11.jpg" />
+    <None Remove="FindPatch\Palace\palcae12.jpg" />
+    <None Remove="FindPatch\Palace\palcae13.jpg" />
+    <None Remove="FindPatch\Palace\palcae2.jpg" />
+    <None Remove="FindPatch\Palace\palcae3.jpg" />
+    <None Remove="FindPatch\Palace\palcae4.jpg" />
+    <None Remove="FindPatch\Palace\palcae5.jpg" />
+    <None Remove="FindPatch\Palace\palcae6.jpg" />
+    <None Remove="FindPatch\Palace\palcae7.jpg" />
+    <None Remove="FindPatch\Palace\palcae8.jpg" />
+    <None Remove="FindPatch\Palace\palcae9.jpg" />
+    <None Remove="FindPatch\Patch\patch1.jpg" />
+    <None Remove="FindPatch\Patch\patch10.jpg" />
+    <None Remove="FindPatch\Patch\patch11.jpg" />
+    <None Remove="FindPatch\Patch\patch12.jpg" />
+    <None Remove="FindPatch\Patch\patch13.jpg" />
+    <None Remove="FindPatch\Patch\patch14.jpg" />
+    <None Remove="FindPatch\Patch\patch15.jpg" />
+    <None Remove="FindPatch\Patch\patch16.jpg" />
+    <None Remove="FindPatch\Patch\patch17.jpg" />
+    <None Remove="FindPatch\Patch\patch18.jpg" />
+    <None Remove="FindPatch\Patch\patch19.jpg" />
+    <None Remove="FindPatch\Patch\patch2.jpg" />
+    <None Remove="FindPatch\Patch\patch20.jpg" />
+    <None Remove="FindPatch\Patch\patch21.jpg" />
+    <None Remove="FindPatch\Patch\patch22.jpg" />
+    <None Remove="FindPatch\Patch\patch23.jpg" />
+    <None Remove="FindPatch\Patch\patch3.jpg" />
+    <None Remove="FindPatch\Patch\patch4.jpg" />
+    <None Remove="FindPatch\Patch\patch5.jpg" />
+    <None Remove="FindPatch\Patch\patch6.jpg" />
+    <None Remove="FindPatch\Patch\patch7.jpg" />
+    <None Remove="FindPatch\Patch\patch8.jpg" />
+    <None Remove="FindPatch\Patch\patch9.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal1.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal10.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal11.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal12.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal2.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal3.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal4.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal5.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal6.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal7.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal8.jpg" />
+    <None Remove="FindTailAnimal\Animal\animal9.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail1.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail10.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail11.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail12.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail2.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail3.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail4.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail5.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail6.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail7.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail8.jpg" />
+    <None Remove="FindTailAnimal\Tail\tail9.jpg" />
+    <None Remove="Game1Pict.png" />
+    <None Remove="GamePicture\FindAnimal.jpg" />
+    <None Remove="GamePicture\FindPatch.jpg" />
+    <None Remove="GamePicture\FindTail.jpg" />
+    <None Remove="GamePicture\HowManySticks.jpg" />
+    <None Remove="GamePicture\OneExtra.png" />
+    <None Remove="GamePicture\TableShult.jpg" />
+    <None Remove="Help\helpGame1.jpg" />
+    <None Remove="Help\helpGame2.jpg" />
+    <None Remove="Help\helpGame3.jpg" />
+    <None Remove="Help\helpGame4.jpg" />
+    <None Remove="Help\helpGame5.jpg" />
+    <None Remove="Help\helpGame6.jpg" />
+    <None Remove="HowManySticks\1.png" />
+    <None Remove="HowManySticks\2.png" />
+    <None Remove="HowManySticks\3.png" />
+    <None Remove="HowManySticks\4.png" />
+    <None Remove="HowManySticks\5.png" />
+    <None Remove="HowManySticks\num1.jpg" />
+    <None Remove="HowManySticks\num10.jpg" />
+    <None Remove="HowManySticks\num2.jpg" />
+    <None Remove="HowManySticks\num3.jpg" />
+    <None Remove="HowManySticks\num4.jpg" />
+    <None Remove="HowManySticks\num5.jpg" />
+    <None Remove="HowManySticks\num6.jpg" />
+    <None Remove="HowManySticks\num7.jpg" />
+    <None Remove="HowManySticks\num8.jpg" />
+    <None Remove="HowManySticks\num9.jpg" />
+    <None Remove="HowManySticks\stick1.png" />
+    <None Remove="HowManySticks\stick2.png" />
+    <None Remove="HowManySticks\stick3.png" />
+    <None Remove="HowManySticks\stick4.png" />
+    <None Remove="HowManySticks\stick5.png" />
+    <None Remove="OneExtra\Task10\1.jpg" />
+    <None Remove="OneExtra\Task10\2.jpg" />
+    <None Remove="OneExtra\Task1\1.jpg" />
+    <None Remove="OneExtra\Task1\2.jpg" />
+    <None Remove="OneExtra\Task2\1.jpg" />
+    <None Remove="OneExtra\Task2\2.jpg" />
+    <None Remove="OneExtra\Task3\1.jpg" />
+    <None Remove="OneExtra\Task3\2.jpg" />
+    <None Remove="OneExtra\Task4\1.jpg" />
+    <None Remove="OneExtra\Task4\2.jpg" />
+    <None Remove="OneExtra\Task5\1.jpg" />
+    <None Remove="OneExtra\Task5\2.jpg" />
+    <None Remove="OneExtra\Task6\1.jpg" />
+    <None Remove="OneExtra\Task6\2.jpg" />
+    <None Remove="OneExtra\Task7\1.jpg" />
+    <None Remove="OneExtra\Task7\2.jpg" />
+    <None Remove="OneExtra\Task8\1.jpg" />
+    <None Remove="OneExtra\Task8\2.jpg" />
+    <None Remove="OneExtra\Task9\1.jpg" />
+    <None Remove="OneExtra\Task9\2.jpg" />
+    <None Remove="OneExtra\Василек.jpg" />
+    <None Remove="OneExtra\Ромашка.jpg" />
+    <None Remove="Василек.jpg" />
+    <None Remove="Ромашка.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="BackImage\ForAnimal.jpg" />
+    <EmbeddedResource Include="FindAnimal\Волк.jpg" />
+    <EmbeddedResource Include="FindAnimal\Жираф.jpg" />
+    <EmbeddedResource Include="FindAnimal\Зебра.jpg" />
+    <EmbeddedResource Include="FindAnimal\Корова.jpg" />
+    <EmbeddedResource Include="FindAnimal\Кошка.jpg" />
+    <EmbeddedResource Include="FindAnimal\Лев.jpg" />
+    <EmbeddedResource Include="FindAnimal\Лиса.jpg" />
+    <EmbeddedResource Include="FindAnimal\Лошадь.jpg" />
+    <EmbeddedResource Include="FindAnimal\Лягушка.jpg" />
+    <EmbeddedResource Include="FindAnimal\Медведь.jpg" />
+    <EmbeddedResource Include="FindAnimal\Мышь.jpg" />
+    <EmbeddedResource Include="FindAnimal\Обезьяна.jpg" />
+    <EmbeddedResource Include="FindAnimal\Овца.jpg" />
+    <EmbeddedResource Include="FindAnimal\Свинья.jpg" />
+    <EmbeddedResource Include="FindAnimal\Собака.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae1.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae10.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae11.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae12.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae13.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae2.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae3.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae4.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae5.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae6.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae7.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae8.jpg" />
+    <EmbeddedResource Include="FindPatch\Palace\palcae9.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch1.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch10.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch11.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch12.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch13.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch14.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch15.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch16.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch17.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch18.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch19.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch2.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch20.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch21.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch22.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch23.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch3.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch4.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch5.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch6.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch7.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch8.jpg" />
+    <EmbeddedResource Include="FindPatch\Patch\patch9.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal1.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal10.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal11.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal12.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal2.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal3.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal4.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal5.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal6.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal7.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal8.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Animal\animal9.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail1.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail10.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail11.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail12.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail2.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail3.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail4.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail5.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail6.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail7.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail8.jpg" />
+    <EmbeddedResource Include="FindTailAnimal\Tail\tail9.jpg" />
+    <EmbeddedResource Include="GamePicture\FindAnimal.jpg" />
+    <EmbeddedResource Include="GamePicture\FindPatch.jpg" />
+    <EmbeddedResource Include="GamePicture\FindTail.jpg" />
+    <EmbeddedResource Include="GamePicture\HowManySticks.jpg" />
+    <EmbeddedResource Include="GamePicture\OneExtra.png" />
+    <EmbeddedResource Include="GamePicture\TableShult.jpg" />
+    <EmbeddedResource Include="Help\helpGame1.jpg" />
+    <EmbeddedResource Include="Help\helpGame2.jpg" />
+    <EmbeddedResource Include="Help\helpGame3.jpg" />
+    <EmbeddedResource Include="Help\helpGame4.jpg" />
+    <EmbeddedResource Include="Help\helpGame5.jpg" />
+    <EmbeddedResource Include="Help\helpGame6.jpg" />
+    <EmbeddedResource Include="HowManySticks\num1.jpg" />
+    <EmbeddedResource Include="HowManySticks\num10.jpg" />
+    <EmbeddedResource Include="HowManySticks\num2.jpg" />
+    <EmbeddedResource Include="HowManySticks\num3.jpg" />
+    <EmbeddedResource Include="HowManySticks\num4.jpg" />
+    <EmbeddedResource Include="HowManySticks\num5.jpg" />
+    <EmbeddedResource Include="HowManySticks\num6.jpg" />
+    <EmbeddedResource Include="HowManySticks\num7.jpg" />
+    <EmbeddedResource Include="HowManySticks\num8.jpg" />
+    <EmbeddedResource Include="HowManySticks\num9.jpg" />
+    <EmbeddedResource Include="HowManySticks\stick1.png" />
+    <EmbeddedResource Include="HowManySticks\stick2.png" />
+    <EmbeddedResource Include="HowManySticks\stick3.png" />
+    <EmbeddedResource Include="HowManySticks\stick4.png" />
+    <EmbeddedResource Include="HowManySticks\stick5.png" />
+    <EmbeddedResource Include="OneExtra\Task10\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task10\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task1\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task1\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task2\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task2\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task3\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task3\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task4\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task4\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task5\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task5\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task6\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task6\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task7\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task7\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task8\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task8\2.jpg" />
+    <EmbeddedResource Include="OneExtra\Task9\1.jpg" />
+    <EmbeddedResource Include="OneExtra\Task9\2.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MvvmLightLibs" Version="5.4.1.1" />
+    <PackageReference Include="sqlite-net-pcl" Version="1.8.116" />
+    <PackageReference Include="Xam.Plugins.TextToSpeech" Version="4.0.0.7" />
+    <PackageReference Include="Xamarin.Forms" Version="5.0.0.2196" />  
+    <PackageReference Include="Xamarin.Essentials" Version="1.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Mono.Android">
+      <HintPath>F:\Practika\VS\Instal\Common7\IDE\ReferenceAssemblies\Microsoft\Framework\MonoAndroid\v13.0\Mono.Android.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Views\FindAnimal.xaml.cs">
+      <DependentUpon>FindAnimal.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\OneExtraPage.xaml.cs">
+      <DependentUpon>OneExtraPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\SelectGamePage.xaml.cs">
+      <DependentUpon>SelectGamePage.xaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="bestResultPage.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="FindTailAnimal.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="HelpPage.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="SignPage.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="tableShultse.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Views\PickUpThePatch.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

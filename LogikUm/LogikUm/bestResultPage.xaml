@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LogikUm.bestResultPage"
+             Title="Лучшие результаты"
+             BackgroundImageSource="forBestResults.jpg">
+
+    <StackLayout Orientation="Vertical" HorizontalOptions="Center" VerticalOptions="Center">
+        <Frame CornerRadius="25" BackgroundColor="#d3d5f0">
+            <StackLayout Orientation="Vertical" HorizontalOptions="Center">
+                <Label x:Name="ng1" Text="" FontSize="24" TextColor="Black"/>
+                <Label x:Name="ng2" Text="" FontSize="24" TextColor="Black"/>
+                <Label x:Name="ng3" Text="" FontSize="24" TextColor="Black"/>
+                <Label x:Name="ng4" Text="" FontSize="24" TextColor="Black"/>
+                <Label x:Name="ng5" Text="" FontSize="24" TextColor="Black"/>
+                <Label x:Name="ng6" Text="" FontSize="24" TextColor="Black"/>
+            </StackLayout>
+        </Frame>
+        <Label FontSize="100"></Label>
+    </StackLayout>
+
+</ContentPage>

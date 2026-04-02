@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:d="http://xamarin.com/schemas/2014/forms/design"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             x:Class="LogikUm.Views.LoginPage"
+             Shell.NavBarIsVisible="False"
+             Title="Регистрация"
+             BackgroundImageSource="https://phonoteka.org/uploads/posts/2021-05/1620170550_55-phonoteka_org-p-fon-dlya-titulnogo-lista-detskii-57.jpg">
+    <StackLayout>
+        <StackLayout Padding="40,130,40,0" VerticalOptions="Center">
+            <Label Text="Добро пожаловать в" HorizontalOptions="Center" FontSize="24" TextColor="Black" />
+            <Label Text="ЛогикУм" HorizontalOptions="Center" FontSize="24" TextColor="Black" />
+            <Label Text="Введи свое имя" HorizontalOptions="Center" FontSize="20" TextColor="Black" Margin="50, 40, 50, 0" />
+            <Frame BackgroundColor="#afd184" Margin="50, 0, 50, 10" CornerRadius="15" BorderColor="Black" Padding="10,2,10,2">
+                <StackLayout>
+                    <Entry x:Name="name_register" BackgroundColor="#afd184" Placeholder="Имя" TextColor="Black" PlaceholderColor="Gray"/>
+                </StackLayout>
+            </Frame>
+            <Label Text="Введи свой возраст" HorizontalOptions="Center" FontSize="20" TextColor="Black" Margin="50, 0, 50, 0" />
+            <Frame BackgroundColor="#afd184" Margin="50, 0, 50, 20" CornerRadius="15" BorderColor="Black" Padding="10,2,10,2">
+                <StackLayout>
+                    <Entry x:Name="age_register" BackgroundColor="#afd184" Placeholder="Возраст" TextColor="Black" PlaceholderColor="Gray"/>
+                </StackLayout>
+            </Frame>
+            <Button Text="Зарегистрироваться" CornerRadius="20" Margin="50,0,50,0" BackgroundColor="#4aae5e" FontSize="16" Clicked="register"/>
+            <Button Text="Назад" CornerRadius="20" Margin="50,0,50,0" BackgroundColor="#4aae5e" FontSize="16" Clicked="goSignIn"/>
+        </StackLayout>
+    </StackLayout>
+</ContentPage>

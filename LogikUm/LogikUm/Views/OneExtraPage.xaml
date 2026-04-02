@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LogikUm.Views.ItemsPage"
+             Title="Найди лишнее"  
+             x:Name="BrowseItemsPage"
+             BackgroundImageSource="OneExtra.png" >
+
+    <StackLayout>
+        <StackLayout Padding="0, 0">
+            <Button x:Name="HelpBut"
+                Text="?" HorizontalOptions="End" 
+                WidthRequest="50" HeightRequest="50"
+                FontSize="28" TextColor="Black" Padding="0, 0, 0, 0"
+                Margin="0,15,15,0" BackgroundColor="#97c0ca" 
+                CornerRadius="50" Clicked="HelpButClick"/>
+            <Label Text="Нажми на лишнюю картинку" HorizontalOptions="Center" 
+                   FontSize="22" TextColor="Black" Padding="0, 00, 0, 0"/>
+        </StackLayout>
+        <Frame BackgroundColor="#cbd2d4" Margin="20, 20, 20, 20" 
+               CornerRadius="10" BorderColor="Gray" Padding="5,2,5,2">
+            <StackLayout Orientation="Vertical">
+                <StackLayout Orientation="Horizontal" HorizontalOptions="Center" >
+                    <Frame BackgroundColor="#6aa9bd" Margin="15, 15, 10, 10" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="gamebut1" 
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button1Click" />
+                    </Frame>
+                    <Frame BackgroundColor="#6aa9bd" Margin="10, 15, 15, 10" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="gamebut2"  
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button2Click" />
+                    </Frame>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal" HorizontalOptions="Center">
+                    <Frame BackgroundColor="#6aa9bd" Margin="15, 10, 10, 10" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="gamebut3" 
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button3Click" />
+                    </Frame>
+                    <Frame BackgroundColor="#6aa9bd" Margin="10, 10, 15, 10" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="gamebut4" 
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button4Click" />
+                    </Frame>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal" HorizontalOptions="Center">
+                    <Frame BackgroundColor="#6aa9bd" Margin="15, 10, 10, 15" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="gamebut5" 
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button5Click" />
+                    </Frame>
+                    <Frame BackgroundColor="#6aa9bd" Margin="10, 10, 15, 15" 
+                           WidthRequest="135" HeightRequest="135"
+                           CornerRadius="20" Padding="0,0,0,0">
+                        <ImageButton x:Name="gamebut6"
+                                 WidthRequest="135" HeightRequest="135" 
+                                 Aspect="Fill" 
+                                 Clicked="button6Click" />
+                    </Frame>
+                </StackLayout>
+            </StackLayout>
+        </Frame>
+    </StackLayout>
+    
+</ContentPage>
